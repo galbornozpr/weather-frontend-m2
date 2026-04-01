@@ -10,7 +10,7 @@ const ciudades = [
         viento: 45,
         sensacion: 8,
         icono: "fa-cloud-bolt",
-        imagen: "https://picsum.photos/seed/gotham/400/250",
+        imagen: "assets/img/gotica.png",
         descripcion:
             "La ciudad eterna de la oscuridad, donde el crimen nunca duerme y las nubes jamás se dispersan.",
         pronostico: [
@@ -63,7 +63,7 @@ const ciudades = [
         viento: 12,
         sensacion: 26,
         icono: "fa-sun",
-        imagen: "https://picsum.photos/seed/metropolis/400/250",
+        imagen: "assets/img/metropolis.png",
         descripcion:
             "La ciudad del mañana, brillante y optimista. Sede del Daily Planet y hogar de Superman.",
         pronostico: [
@@ -96,7 +96,7 @@ const ciudades = [
         viento: 20,
         sensacion: 16,
         icono: "fa-cloud-sun",
-        imagen: "https://picsum.photos/seed/starcity/400/250",
+        imagen: "assets/img/star city.png",
         descripcion:
             "Ciudad costera hogar de Green Arrow, conocida por su mezcla de industria y vida portuaria.",
         pronostico: [
