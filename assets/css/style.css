@@ -1,0 +1,86 @@
+:root {
+    --color-fondo: #0d0d1a;
+    --color-navbar: #080814;
+    --color-card: #1a1a2e;
+    --color-card-hover: #16213e;
+    --color-acento: #f0c040;
+    --color-texto: #e0e0e0;
+    --color-muted: #888;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+/* separador navbar footer header*/
+#navbar,
+#footer {
+    background-color: var(--color-navbar);
+}
+
+header h1 {
+    color: var(--color-texto);
+}
+
+/* cards -- Vista home */
+.card-ciudad {
+    background-color: var(--color-card);
+    color: var(--color-texto);
+    border: 1px solid #2a2a4a;
+    cursor: pointer;
+    transition:
+        transform 0.3s,
+        box-shadow 0.3s;
+}
+
+.card-ciudad:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(240, 192, 64, 0.2);
+    border-color: var(--color-acento);
+}
+
+.card-ciudad .card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-ciudad .text-muted {
+    color: var(--color-muted) !important;
+}
+
+/* iconito */
+.icono-clima {
+    color: var(--color-acento);
+}
+
+.card-pronostico {
+    background-color: var(--color-card);
+    color: var(--color-texto);
+    border: 1px solid #2a2a4a;
+    transition: transform 0.2s;
+}
+
+.card-pronostico:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-acento);
+}
+
+.card-pronostico .text-muted {
+    color: var(--color-muted) !important;
+}
+
+/* vista detalle */
+#vista-detalle {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+#detalle-container .img-fluid {
+    max-height: 400px;
+}
+#detalle-container .list-group-item {
+    background-color: var(--color-card);
+    color: var(--color-texto);
+    border-color: #2a2a4a;
+}
